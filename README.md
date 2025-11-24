@@ -1,7 +1,9 @@
-🩸 Menstrual Cup Comfort Score Prediction 🧠
+**🩸 Menstrual Cup Comfort Score Prediction 🧠**
+
 This project uses Machine Learning algorithms to predict the Comfort Score of a menstrual cup based on its design specifications and user attributes. The goal is to identify which physical characteristics (like size, material, and firmness) and user-specific factors are the most significant predictors of user comfort.
 
 ⚙️ Project Structure
+
 The core of the project is contained within a single Jupyter Notebook:
 
 Comfort Score Prediction.ipynb: The main notebook containing all data loading, preprocessing, model training, evaluation, and analysis.
@@ -9,6 +11,7 @@ Comfort Score Prediction.ipynb: The main notebook containing all data loading, p
 Cup Designs.csv: The dataset used for training and testing the models (assumed to be in the same directory as the notebook).
 
 🚀 Key Features
+
 Data Analysis: Initial exploration and cleaning of the menstrual cup design dataset, including handling missing values in columns like stem_type and birth_type.
 
 Data Preprocessing: Implementation of a ColumnTransformer pipeline for feature scaling and encoding:
@@ -30,6 +33,7 @@ Hyperparameter Tuning: Use of GridSearchCV to find the optimal parameters for th
 Feature Importance: Analysis of model coefficients and SHAP values to interpret feature influence on the predicted Comfort Score.
 
 📊 Results and Insights
+
 Top Predictive Features (from Linear Model/SHAP Analysis)
 Based on the analysis, the following features showed a strong influence on the predicted comfort_score:
 
@@ -69,6 +73,7 @@ jupyter notebook Comfort Score Prediction.ipynb
 Run all cells sequentially to reproduce the data analysis, modeling, and results.
 
 🧪 Technologies Used
+
 Python
 
 Pandas & NumPy (Data manipulation).
